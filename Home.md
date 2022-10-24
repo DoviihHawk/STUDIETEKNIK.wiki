@@ -6,3 +6,4 @@ Mark Down : [tutorial](https://www.markdowntutorial.com/)
 * [links](https://github.com/DoviihHawk/STUDIETEKNIK/wiki/Links)
 * [images](https://github.com/DoviihHawk/STUDIETEKNIK/wiki/Images)
 * [blockqoutes](https://github.com/DoviihHawk/STUDIETEKNIK/wiki/blockquotes)
+* 
