@@ -1,4 +1,4 @@
 # STUDIETEKNIK
 Målpind : [se Målpin](https://github.com/DoviihHawk/STUDIETEKNIK/wiki/m%C3%A5lpin)
 Mark Down : [tutorial](https://www.markdowntutorial.com/)
-*[italics and bold](https://github.com/DoviihHawk/STUDIETEKNIK/wiki/Italics-and-bold)
+* [italics and bold](https://github.com/DoviihHawk/STUDIETEKNIK/wiki/Italics-and-bold)
