@@ -1,2 +1,2 @@
 # STUDIETEKNIK
-### Målpind : 
+### Målpind : [se Målpin](https://github.com/DoviihHawk/STUDIETEKNIK/wiki/m%C3%A5lpin)
