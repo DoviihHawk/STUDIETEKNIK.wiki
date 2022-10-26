@@ -12,6 +12,6 @@ Mark Down : [tutorial](https://www.markdowntutorial.com/)
 [my board](https://github.com/users/DoviihHawk/projects/1)
 
 ### Softwareudviklingsmodel
-*vandfaldsmodellen
-*vandfaldsmodellen
-*vandfaldsmodellen
+* vandfaldsmodellen
+* vandfaldsmodellen
+* vandfaldsmodellen
