@@ -10,3 +10,8 @@ Mark Down : [tutorial](https://www.markdowntutorial.com/)
 * [paragraphs](https://github.com/DoviihHawk/STUDIETEKNIK/wiki/paragraphs)
 
 [my board](https://github.com/users/DoviihHawk/projects/1)
+
+### Softwareudviklingsmodel
+*vandfaldsmodellen
+*vandfaldsmodellen
+*vandfaldsmodellen
