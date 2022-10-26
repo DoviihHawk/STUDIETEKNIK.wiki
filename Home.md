@@ -11,7 +11,10 @@ Mark Down : [tutorial](https://www.markdowntutorial.com/)
 
 [my board](https://github.com/users/DoviihHawk/projects/1)
 
-### Softwareudviklingsmodel
+### Softwareudviklingsmodeller
 * vandfaldsmodellen
 * vandfaldsmodellen
 * vandfaldsmodellen
+
+### user story for søgemaskinen for H3 forløb
+* du har 3 valg muligheder, du kan vælge imellem fag, lærer og elev. der er 3 tal du kan vælge imellem ud fra de ting. tryk på et tal, også "enter" på dit keyboard derefter skal du skrive navnet på den ting, fuld navn hvis det er en person f.eks "Leonard fries Norling" og derefter vil du få omlysninger på den ting du har søgt på.
